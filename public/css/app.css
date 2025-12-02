@@ -1,0 +1,317 @@
+/* GOOGLE FONTS POPPINS */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-padding-top: 2 rem;
+    scroll-behavior: smooth;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Poppins", sans-serif;
+}
+:root {
+    --main-color: #ffffff;
+}
+section {
+    padding: 50px 10%;
+}
+*::selection {
+    color: #ffffff;
+    background: #1e1d1d;
+}
+img {
+    width: 100%;
+}
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #1e1d1d;
+    box-shadow: 0 4px 20px rgb(14 55 54 / 14%);
+    padding: 15px 10%;
+    transition: 0.2s;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar li {
+    display: inline;
+}
+
+.navbar li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.navbar li a:hover {
+    background-color: #111;
+}
+
+.user-info {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-toggle {
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    right: 0;
+}
+
+.dropdown-content form {
+    display: block;
+    padding: 12px 16px;
+}
+
+.logout-button {
+    background-color: transparent;
+    border: none;
+    color: #333;
+    padding: 5px 10px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    width: 100%;
+    text-align: left;
+}
+
+.logout-button:hover {
+    background-color: #f1f1f1;
+}
+
+.logo img {
+    width: 40px;
+    display: flex;
+    align-items: center;
+}
+.bx-menu {
+    color: #ffffff;
+}
+.navbar {
+    display: flex;
+}
+.navbar a {
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 11px 20px;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+.navbar a:hover {
+    color: #a556ca;
+}
+#menu-icon {
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 1001;
+    display: none;
+}
+
+/* HEADER BIRU BERANDA */
+.home#home {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    background: #558eb7;
+    gap: 1rem;
+}
+.home-text {
+    flex: 1 1 17rem;
+}
+.home-img {
+    flex: 1 1 17rem;
+}
+.home-img img {
+    animation: animate 3s linear infinite;
+}
+@keyframes animate {
+    0% {
+        transform: translate(-11px, 0);
+    }
+    50% {
+        transform: translate(-0px, -11px);
+    }
+    100% {
+        transform: translate(-11px, 0);
+    }
+}
+.home-text h1 {
+    font-size: 3.2rem;
+    color: #1e1d1d;
+}
+.home-text span {
+    font-size: 1rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #1e1d1d;
+}
+.login-button {
+    padding: 7px 16px;
+    border: 2px solid #1e1d1d;
+    border-radius: 40px;
+    color: #1e1d1d;
+}
+.login-button:hover {
+    background: #a556ca;
+}
+
+.input-mobil {
+    border: 1px solid black;
+    width: 400px;
+    height: 500px;
+    background-color: #558eb7;
+    color: white;
+    border-radius: 20px;
+}
+.home#nameTag {
+    align-items: center;
+    display: flex;
+    justify-content: flex-start;
+    font-size: 1.4rem;
+    color: #ffffff;
+    font-family: "poppins", "sans-serif";
+    list-style: none; /* Menghapus bullet point dari daftar */
+    padding: 0;
+    margin: 0;
+    margin-right: 1x;
+}
+
+/* DAFTAR MOBIL */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+form {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    margin-top: 100px;
+    margin-bottom: 10px;
+}
+
+.form-container {
+    display: flex;
+}
+
+.img-container {
+    float: left; /* Mobil di sebelah kiri */
+    width: 50%;
+    margin-right: 20px;
+}
+
+.input-container {
+    float: left; /* Formulir di sebelah kanan */
+    width: 50%;
+}
+.home-img {
+    text-align: center;
+    height: 400px; /* Mengatur tinggi gambar */
+    width: 100%; /* Mengisi seluruh lebar */
+    margin-top: 100px;
+}
+
+.home-img img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #cc4242;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #cc4242;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.sopir {
+    margin-bottom: 20px;
+}
+
+.sopir label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.sopir select {
+    width: 100%;
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.sopir select:focus {
+    outline: none;
+    border-color: #66afe9;
+    box-shadow: 0 0 5px rgba(102, 175, 233, 0.5);
+}
+.form-container #deskripsi {
+    margin-top: 10px; /* Atur jarak antara gambar dan deskripsi */
+    text-align: center;
+}

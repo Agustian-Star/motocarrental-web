@@ -1,0 +1,109 @@
+.btn-primary {
+    background-color: #007bff; /* Warna latar belakang biru */
+    color: white; /* Warna teks */
+    padding: 10px 20px; /* Padding pada tombol */
+    border: none; /* Hilangkan border */
+    border-radius: 5px; /* Membuat sudut tombol menjadi bulat */
+    text-decoration: none; /* Hilangkan garis bawah pada teks tautan */
+    font-size: 16px; /* Ukuran font */
+    transition: background-color 0.3s; /* Animasi perubahan warna */
+}
+
+.btn-primary:hover {
+    background-color: #0056b3; /* Warna latar belakang saat hover */
+}
+.finish-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff; /* Warna biru */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: center;
+    margin: 20px auto; /* Margin otomatis untuk center */
+    width: 150px; /* Lebar tombol */
+}
+
+.finish-btn:hover {
+    background-color: #0056b3; /* Warna biru gelap untuk hover */
+}
+
+h4 {
+    margin: 0;
+}
+
+.w-full {
+    width: 100%;
+}
+
+.w-half {
+    width: 50%;
+}
+
+.margin-top {
+    margin-top: 1.25rem;
+}
+
+.footer {
+    font-size: 0.875rem;
+    padding: 1rem;
+    background-color: rgb(241 245 249);
+}
+
+table {
+    width: 100%;
+    border-spacing: 0;
+    border-collapse: collapse; /* Ensures no gaps between borders */
+}
+
+table.products {
+    font-size: 0.875rem;
+}
+
+table.products, table.products th, table.products td {
+    border: 1px solid #000; /* Adds border to table, headers, and cells */
+}
+
+table.products th, table.products td {
+    padding: 0.5rem;
+    text-align: left;
+}
+
+table.products tr {
+    background-color: rgb(96 165 250);
+}
+
+table.products th {
+    color: #ffffff;
+}
+
+table tr.items {
+    background-color: rgb(241 245 249);
+}
+
+.total {
+    text-align: right;
+    margin-top: 1rem;
+    font-size: 0.875rem;
+}
+
+.container {
+    width: 100%;
+    padding: 1rem;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.download-btn {
+    background-color: rgb(96 165 250);
+    color: white;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 4px;
+}
